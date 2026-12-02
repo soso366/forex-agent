@@ -1,6 +1,6 @@
 # Paper trading — CombinedBinHAndClucV5_cap45
 
-Départ : 2026-10-22 · mis à jour : 2026-12-01 16:18 UTC (dernière bougie 2026-12-01 16:10) · 40.7 jours
+Départ : 2026-10-22 · mis à jour : 2026-12-02 21:44 UTC (dernière bougie 2026-12-02 21:35) · 41.9 jours
 
 Simulation uniquement, aucun ordre réel. Capital 150 USDT, 2 positions max, mise 50 USDT, frais 0,10 %/ordre.
 
