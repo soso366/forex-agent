@@ -106,5 +106,32 @@
   "resultat_pct": -0.63,
   "resultat_usdt": -0.31,
   "sortie": "roi"
+ },
+ {
+  "paire": "BTC/USDT",
+  "ouverture": "2026-12-03 09:40",
+  "fermeture": "2026-12-03 10:25",
+  "duree_min": 45,
+  "resultat_pct": -1.26,
+  "resultat_usdt": -0.63,
+  "sortie": "roi"
+ },
+ {
+  "paire": "ETH/USDT",
+  "ouverture": "2026-12-03 12:10",
+  "fermeture": "2026-12-03 12:55",
+  "duree_min": 45,
+  "resultat_pct": 0.14,
+  "resultat_usdt": 0.07,
+  "sortie": "roi"
+ },
+ {
+  "paire": "SOL/USDT",
+  "ouverture": "2026-12-03 12:10",
+  "fermeture": "2026-12-03 12:55",
+  "duree_min": 45,
+  "resultat_pct": -0.15,
+  "resultat_usdt": -0.08,
+  "sortie": "roi"
  }
 ]
