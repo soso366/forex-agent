@@ -72,21 +72,21 @@
   "sortie": "roi"
  },
  {
-  "paire": "ETH/USDT",
-  "ouverture": "2026-11-20 15:20",
-  "fermeture": "2026-11-20 16:05",
-  "duree_min": 45,
-  "resultat_pct": -2.67,
-  "resultat_usdt": -1.33,
-  "sortie": "roi"
- },
- {
   "paire": "ADA/USDT",
   "ouverture": "2026-11-20 15:20",
   "fermeture": "2026-11-20 16:05",
   "duree_min": 45,
   "resultat_pct": -1.05,
   "resultat_usdt": -0.53,
+  "sortie": "roi"
+ },
+ {
+  "paire": "ETH/USDT",
+  "ouverture": "2026-11-20 15:20",
+  "fermeture": "2026-11-20 16:05",
+  "duree_min": 45,
+  "resultat_pct": -2.67,
+  "resultat_usdt": -1.33,
   "sortie": "roi"
  },
  {
@@ -132,6 +132,24 @@
   "duree_min": 45,
   "resultat_pct": -0.15,
   "resultat_usdt": -0.08,
+  "sortie": "roi"
+ },
+ {
+  "paire": "BTC/USDT",
+  "ouverture": "2026-12-04 22:50",
+  "fermeture": "2026-12-04 23:35",
+  "duree_min": 45,
+  "resultat_pct": -1.93,
+  "resultat_usdt": -0.96,
+  "sortie": "roi"
+ },
+ {
+  "paire": "ETH/USDT",
+  "ouverture": "2026-12-04 22:50",
+  "fermeture": "2026-12-04 23:35",
+  "duree_min": 45,
+  "resultat_pct": 0.55,
+  "resultat_usdt": 0.28,
   "sortie": "roi"
  }
 ]
