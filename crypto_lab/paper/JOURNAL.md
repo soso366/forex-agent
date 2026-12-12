@@ -1,21 +1,22 @@
 # Paper trading — CombinedBinHAndClucV5_cap45
 
-Départ : 2026-10-22 · mis à jour : 2026-12-11 15:26 UTC (dernière bougie 2026-12-11 15:20) · 50.6 jours
+Départ : 2026-10-22 · mis à jour : 2026-12-12 14:56 UTC (dernière bougie 2026-12-12 14:50) · 51.6 jours
 
 Simulation uniquement, aucun ordre réel. Capital 150 USDT, 2 positions max, mise 50 USDT, frais 0,10 %/ordre.
 
 | | Paper trading | Attendu (backtest) |
 |---|---|---|
-| Capital | 141.62 USDT (avec glissement : 140.62) | — |
-| Trades terminés | 20 (0.39 / jour) | ≈ 0.69 / jour |
-| Taux de gain | 30.0 % | ≈ 68 % |
-| Gain moyen par trade | -0.938 % | ≈ 0.35 % |
+| Capital | 142.0 USDT (avec glissement : 140.95) | — |
+| Trades terminés | 21 (0.41 / jour) | ≈ 0.69 / jour |
+| Taux de gain | 33.3 % | ≈ 68 % |
+| Gain moyen par trade | -0.862 % | ≈ 0.35 % |
 | Positions ouvertes | 0 | — |
 
 ## Journal
 
 | Paire | Ouverture (UTC) | Fermeture (UTC) | Durée | Résultat | USDT | Sortie |
 |---|---|---|---|---|---|---|
+| LTC/USDT | 2026-12-11 20:15 | 2026-12-11 21:00 | 45 min | 0.76 % | 0.38 | roi |
 | BTC/USDT | 2026-12-05 12:50 | 2026-12-05 13:35 | 45 min | -0.19 % | -0.1 | roi |
 | ETH/USDT | 2026-12-05 12:50 | 2026-12-05 13:35 | 45 min | -2.46 % | -1.23 | roi |
 | BTC/USDT | 2026-12-05 10:30 | 2026-12-05 10:35 | 5 min | 1.8 % | 0.9 | roi |
@@ -24,10 +25,10 @@ Simulation uniquement, aucun ordre réel. Capital 150 USDT, 2 positions max, mis
 | ETH/USDT | 2026-12-03 12:10 | 2026-12-03 12:55 | 45 min | 0.14 % | 0.07 | roi |
 | SOL/USDT | 2026-12-03 12:10 | 2026-12-03 12:55 | 45 min | -0.15 % | -0.08 | roi |
 | BTC/USDT | 2026-12-03 09:40 | 2026-12-03 10:25 | 45 min | -1.26 % | -0.63 | roi |
-| BTC/USDT | 2026-11-21 03:35 | 2026-11-21 04:20 | 45 min | -2.19 % | -1.09 | roi |
 | ETH/USDT | 2026-11-21 03:35 | 2026-11-21 04:20 | 45 min | -0.63 % | -0.31 | roi |
-| ADA/USDT | 2026-11-20 15:20 | 2026-11-20 16:05 | 45 min | -1.05 % | -0.53 | roi |
+| BTC/USDT | 2026-11-21 03:35 | 2026-11-21 04:20 | 45 min | -2.19 % | -1.09 | roi |
 | ETH/USDT | 2026-11-20 15:20 | 2026-11-20 16:05 | 45 min | -2.67 % | -1.33 | roi |
+| ADA/USDT | 2026-11-20 15:20 | 2026-11-20 16:05 | 45 min | -1.05 % | -0.53 | roi |
 | ADA/USDT | 2026-11-14 20:55 | 2026-11-14 21:40 | 45 min | -0.33 % | -0.17 | roi |
 | AVAX/USDT | 2026-11-14 20:55 | 2026-11-14 21:40 | 45 min | 0.18 % | 0.09 | roi |
 | ETH/USDT | 2026-11-08 21:55 | 2026-11-08 22:40 | 45 min | -1.89 % | -0.94 | roi |

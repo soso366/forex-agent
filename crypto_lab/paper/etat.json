@@ -1,8 +1,8 @@
 {
- "mis_a_jour_utc": "2026-12-11 15:26",
- "derniere_bougie_utc": "2026-12-11 15:20",
+ "mis_a_jour_utc": "2026-12-12 14:56",
+ "derniere_bougie_utc": "2026-12-12 14:50",
  "depart": "2026-10-22",
- "jours": 50.6,
+ "jours": 51.6,
  "strategie": "CombinedBinHAndClucV5_cap45",
  "paires": [
   "BTC/USDT",
@@ -22,13 +22,13 @@
   "ETC/USDT"
  ],
  "capital_depart": 150.0,
- "capital_actuel": 141.62,
- "capital_avec_glissement": 140.62,
- "trades_termines": 20,
+ "capital_actuel": 142.0,
+ "capital_avec_glissement": 140.95,
+ "trades_termines": 21,
  "trades_en_cours": 0,
- "taux_gain_pct": 30.0,
- "gain_moyen_pct": -0.938,
- "trades_par_jour": 0.39,
+ "taux_gain_pct": 33.3,
+ "gain_moyen_pct": -0.862,
+ "trades_par_jour": 0.41,
  "attendu_backtest": {
   "trades_par_jour": 0.69,
   "taux_gain_pct": 68,
