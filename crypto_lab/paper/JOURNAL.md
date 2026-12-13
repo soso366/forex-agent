@@ -1,13 +1,13 @@
 # Paper trading — CombinedBinHAndClucV5_cap45
 
-Départ : 2026-10-22 · mis à jour : 2026-12-12 14:56 UTC (dernière bougie 2026-12-12 14:50) · 51.6 jours
+Départ : 2026-10-22 · mis à jour : 2026-12-13 13:38 UTC (dernière bougie 2026-12-13 13:30) · 52.6 jours
 
 Simulation uniquement, aucun ordre réel. Capital 150 USDT, 2 positions max, mise 50 USDT, frais 0,10 %/ordre.
 
 | | Paper trading | Attendu (backtest) |
 |---|---|---|
 | Capital | 142.0 USDT (avec glissement : 140.95) | — |
-| Trades terminés | 21 (0.41 / jour) | ≈ 0.69 / jour |
+| Trades terminés | 21 (0.4 / jour) | ≈ 0.69 / jour |
 | Taux de gain | 33.3 % | ≈ 68 % |
 | Gain moyen par trade | -0.862 % | ≈ 0.35 % |
 | Positions ouvertes | 0 | — |
