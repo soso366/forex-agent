@@ -187,5 +187,14 @@
   "resultat_pct": 0.76,
   "resultat_usdt": 0.38,
   "sortie": "roi"
+ },
+ {
+  "paire": "ETH/USDT",
+  "ouverture": "2026-12-14 22:35",
+  "fermeture": "2026-12-14 23:20",
+  "duree_min": 45,
+  "resultat_pct": -0.86,
+  "resultat_usdt": -0.43,
+  "sortie": "roi"
  }
 ]
