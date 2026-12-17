@@ -1,8 +1,8 @@
 {
- "mis_a_jour_utc": "2026-12-16 11:49",
- "derniere_bougie_utc": "2026-12-16 11:40",
+ "mis_a_jour_utc": "2026-12-17 06:11",
+ "derniere_bougie_utc": "2026-12-17 06:05",
  "depart": "2026-10-22",
- "jours": 55.5,
+ "jours": 56.3,
  "strategie": "CombinedBinHAndClucV5_cap45",
  "paires": [
   "BTC/USDT",
@@ -28,7 +28,7 @@
  "trades_en_cours": 0,
  "taux_gain_pct": 31.8,
  "gain_moyen_pct": -0.866,
- "trades_par_jour": 0.4,
+ "trades_par_jour": 0.39,
  "attendu_backtest": {
   "trades_par_jour": 0.69,
   "taux_gain_pct": 68,
