@@ -1,8 +1,8 @@
 {
- "mis_a_jour_utc": "2026-12-18 05:39",
- "derniere_bougie_utc": "2026-12-18 05:30",
+ "mis_a_jour_utc": "2026-12-19 05:29",
+ "derniere_bougie_utc": "2026-12-19 05:20",
  "depart": "2026-10-22",
- "jours": 57.2,
+ "jours": 58.2,
  "strategie": "CombinedBinHAndClucV5_cap45",
  "paires": [
   "BTC/USDT",
