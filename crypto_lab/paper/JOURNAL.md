@@ -1,21 +1,22 @@
 # Paper trading — CombinedBinHAndClucV5_cap45
 
-Départ : 2026-10-22 · mis à jour : 2027-01-01 07:18 UTC (dernière bougie 2027-01-01 07:10) · 71.3 jours
+Départ : 2026-10-22 · mis à jour : 2027-01-02 06:50 UTC (dernière bougie 2027-01-02 06:45) · 72.3 jours
 
 Simulation uniquement, aucun ordre réel. Capital 150 USDT, 2 positions max, mise 50 USDT, frais 0,10 %/ordre.
 
 | | Paper trading | Attendu (backtest) |
 |---|---|---|
-| Capital | 141.57 USDT (avec glissement : 140.47) | — |
-| Trades terminés | 22 (0.31 / jour) | ≈ 0.69 / jour |
-| Taux de gain | 31.8 % | ≈ 68 % |
-| Gain moyen par trade | -0.866 % | ≈ 0.35 % |
+| Capital | 140.89 USDT (avec glissement : 139.74) | — |
+| Trades terminés | 23 (0.32 / jour) | ≈ 0.69 / jour |
+| Taux de gain | 30.4 % | ≈ 68 % |
+| Gain moyen par trade | -0.892 % | ≈ 0.35 % |
 | Positions ouvertes | 0 | — |
 
 ## Journal
 
 | Paire | Ouverture (UTC) | Fermeture (UTC) | Durée | Résultat | USDT | Sortie |
 |---|---|---|---|---|---|---|
+| DOGE/USDT | 2027-01-01 21:10 | 2027-01-01 21:55 | 45 min | -1.36 % | -0.68 | roi |
 | ETH/USDT | 2026-12-14 22:35 | 2026-12-14 23:20 | 45 min | -0.86 % | -0.43 | roi |
 | LTC/USDT | 2026-12-11 20:15 | 2026-12-11 21:00 | 45 min | 0.76 % | 0.38 | roi |
 | BTC/USDT | 2026-12-05 12:50 | 2026-12-05 13:35 | 45 min | -0.19 % | -0.1 | roi |
